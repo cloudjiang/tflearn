@@ -5,6 +5,7 @@ More info at https://github.com/ichuang/tflearn_seq2seq
 
 from __future__ import division, print_function
 
+import utils.session
 import os
 import sys
 import tflearn
@@ -14,7 +15,7 @@ import json
 import numpy as np
 import tensorflow as tf
 
-from tensorflow.python.ops import seq2seq
+from tensorflow.contrib.legacy_seq2seq.python.ops import seq2seq
 from tensorflow.python.ops import rnn_cell
 
 #-----------------------------------------------------------------------------
