@@ -5,6 +5,7 @@ More info at https://github.com/ichuang/tflearn_seq2seq
 
 from __future__ import division, print_function
 
+import utils.session
 import os
 import sys
 import tflearn
